@@ -1,0 +1,7 @@
+email.username=test_email@example.com
+email.password=test_email_password
+email.from=testemail@example.com
+mail.smtp.host=smtp.example.com
+mail.smtp.port=587
+mail.smtp.auth=true
+mail.smtp.starttls.enable=true

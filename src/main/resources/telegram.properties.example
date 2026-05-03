@@ -1,0 +1,2 @@
+telegram.bot.token=BOT_TOKEN
+telegram.api.url=https://api.telegram.org/bot%s/sendMessage

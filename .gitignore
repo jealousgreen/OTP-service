@@ -1,0 +1,11 @@
+target/
+*.log
+.env
+.idea/
+*.iml
+.vscode/
+otp-codes.txt
+
+src/main/resources/email.properties
+src/main/resources/sms.properties
+src/main/resources/telegram.properties
