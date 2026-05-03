@@ -97,10 +97,9 @@ token.ttl.minutes=60
 Для Telegram настройте `src/main/resources/telegram.properties`:
 
 ```properties
-telegram.bot.token=YOUR_BOT_TOKEN
+telegram.bot.token=BOT_TOKEN
 telegram.api.url=https://api.telegram.org/bot%s/sendMessage
 ```
-
 У пользователя должен быть заполнен `telegramChatId`.
 
 ## Сборка и запуск
@@ -166,7 +165,7 @@ curl -X POST http://localhost:8080/api/auth/login \
 }
 ```
 
-Далее используйте токен так:
+Далее используйте токен:
 
 ```http
 Authorization: Bearer uuid-token
@@ -310,10 +309,4 @@ java -jar target/otp-service-1.0.0.jar
 7. Открыть `otp-codes.txt`, взять код.
 8. Вызвать `/api/user/otp/validate`.
 
-## Примечания
 
-- Пароли пользователей не хранятся в открытом виде.
-- OTP-коды тоже не хранятся в открытом виде, в БД сохраняется BCrypt-хеш.
-- Для тестирования быстрее всего использовать канал `FILE`.
-- Для SMS нужен запущенный SMPPsim или совместимый эмулятор.
-- Для Telegram нужно создать бота через BotFather и получить `chatId` пользователя.
